@@ -1,0 +1,10 @@
+{
+  "name": "first-web-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio mini-games with friend multiplayer backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

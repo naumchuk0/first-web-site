@@ -35,6 +35,49 @@
 	font-family: math;
 	color: white;
 }
+#FriendsPanel {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	background: rgba(255, 255, 255, 0.1);
+	padding: 8px;
+	border-radius: 10px;
+	color: white;
+	font-family: math;
+	margin-left: 10px;
+	flex-wrap: wrap;
+}
+.friends-title {
+	font-weight: bold;
+	margin-right: 6px;
+}
+#roomCodeInput {
+	width: 90px;
+	padding: 6px;
+	border-radius: 8px;
+	border: none;
+	text-transform: uppercase;
+}
+#createRoom, #joinRoom {
+	border: none;
+	border-radius: 10px;
+	padding: 6px 10px;
+	cursor: pointer;
+}
+#playersBoard {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+.player-line {
+	background: rgba(0, 0, 0, 0.2);
+	padding: 4px 8px;
+	border-radius: 8px;
+	font-size: 12px;
+}
+.player-line.me {
+	outline: 1px solid limegreen;
+}
 .But{
 	width: 75px;
 	height: 75px;

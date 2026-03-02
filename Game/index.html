@@ -3,39 +3,40 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title> 
+	<title>Number Game</title>
 	<link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 	<a id="Str">Start</a>
 	<form id="Mode">
-		<input type="radio" name="Name?" value="easy">Easy
+		<input type="radio" name="Name?" value="easy" checked>Easy
 		<input type="radio" name="Name?" value="hard">Hard
 		<input type="radio" name="Name?" value="very easy">Impossible
 	</form>
+
+	<div id="FriendsPanel">
+		<p class="friends-title">Play with friends</p>
+		<button id="createRoom" type="button">Create Room</button>
+		<input id="roomCodeInput" type="text" maxlength="6" placeholder="Room code">
+		<button id="joinRoom" type="button">Join Room</button>
+		<p id="roomStatus">Offline mode</p>
+		<div id="playersBoard"></div>
+	</div>
 
 	<button id="changeBackgroundSal"></button>
 	<button id="changeBackgroundBla" class="hidden"></button>
 	
 	<p id="timer"></p>
-	<div id="ForDiv" class="hidden">
-	</div>
-	<div id="ForDiv2" class="hidden">
-	</div>
+	<div id="ForDiv" class="hidden"></div>
+	<div id="ForDiv2" class="hidden"></div>
 
 	<script type="text/javascript" src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-
 	<script type="text/javascript" src="script.js"></script>
-
 	<script>
 		let game = new Cellpie();
-
 		$("#Str").on("click", function() {
 			game.loh();
 		});	
 	</script>
-
-	
 </body>
 </html>
